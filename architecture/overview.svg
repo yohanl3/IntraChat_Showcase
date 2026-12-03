@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="820" viewBox="0 0 1600 820" role="img" aria-labelledby="title description">
+  <title id="title">IntraChat high-level application architecture</title>
+  <desc id="description">React and Vite connect to the Spring Boot REST API. The API handles authentication, authorization and application workflows, persists records in MySQL through Spring Data JPA, and integrates with a Python FastAPI service for clarity and risk analysis.</desc>
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fbff"/>
+      <stop offset="1" stop-color="#eef4fa"/>
+    </linearGradient>
+    <linearGradient id="backend" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2740"/>
+      <stop offset="1" stop-color="#123e58"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="145%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#0b2740" flood-opacity="0.07"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L9 5 L0 10" fill="none" stroke="#168eaf" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="820" rx="24" fill="url(#canvas)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="70" y="61" width="8" height="47" rx="4" fill="#05a7c9"/>
+    <text x="98" y="98" font-size="43" font-weight="700" fill="#102d42">IntraChat</text>
+    <text x="98" y="137" font-size="22" fill="#526b7e">High-level application architecture</text>
+    <text x="1490" y="92" text-anchor="end" font-size="14" font-weight="700" letter-spacing="2" fill="#557084">APPLICATION OVERVIEW</text>
+    <line x1="70" y1="166" x2="1530" y2="166" stroke="#dce6ed"/>
+
+    <g filter="url(#shadow)">
+      <rect x="70" y="285" width="340" height="250" rx="22" fill="#ffffff" stroke="#ccdde7" stroke-width="1.5"/>
+      <rect x="560" y="220" width="460" height="380" rx="24" fill="url(#backend)"/>
+      <rect x="1200" y="225" width="330" height="195" rx="22" fill="#ffffff" stroke="#ccdde7" stroke-width="1.5"/>
+      <rect x="1200" y="490" width="330" height="195" rx="22" fill="#ffffff" stroke="#ccdde7" stroke-width="1.5"/>
+    </g>
+
+    <text x="100" y="325" font-size="13" font-weight="700" letter-spacing="2" fill="#168eaf">FRONTEND</text>
+    <text x="100" y="374" font-size="31" font-weight="700" fill="#102d42">React + Vite</text>
+    <line x1="100" y1="395" x2="380" y2="395" stroke="#e2eaf0"/>
+    <text x="100" y="435" font-size="20" fill="#526b7e">Workspace interface</text>
+    <text x="100" y="472" font-size="20" fill="#526b7e">Demo and work modes</text>
+
+    <text x="596" y="264" font-size="13" font-weight="700" letter-spacing="2" fill="#77def0">JAVA BACKEND</text>
+    <text x="596" y="317" font-size="34" font-weight="700" fill="#ffffff">Spring Boot</text>
+    <text x="596" y="356" font-size="28" fill="#e4f2fa">REST API</text>
+    <line x1="596" y1="382" x2="984" y2="382" stroke="#416077"/>
+    <g font-size="20" fill="#e4f2fa">
+      <circle cx="604" cy="420" r="4" fill="#65d9ed"/><text x="624" y="427">Authentication and authorization</text>
+      <circle cx="604" cy="462" r="4" fill="#65d9ed"/><text x="624" y="469">Request validation</text>
+      <circle cx="604" cy="504" r="4" fill="#65d9ed"/><text x="624" y="511">Application workflows</text>
+      <circle cx="604" cy="546" r="4" fill="#65d9ed"/><text x="624" y="553">Service integration</text>
+    </g>
+
+    <text x="1230" y="265" font-size="13" font-weight="700" letter-spacing="2" fill="#168eaf">PERSISTENCE</text>
+    <text x="1230" y="311" font-size="31" font-weight="700" fill="#102d42">MySQL</text>
+    <text x="1230" y="352" font-size="20" fill="#526b7e">Application records</text>
+    <text x="1230" y="384" font-size="18" fill="#526b7e">Spring Data JPA</text>
+
+    <text x="1230" y="530" font-size="13" font-weight="700" letter-spacing="2" fill="#168eaf">ML SERVICE</text>
+    <text x="1230" y="576" font-size="30" font-weight="700" fill="#102d42">Python + FastAPI</text>
+    <text x="1230" y="617" font-size="20" fill="#526b7e">Task clarity</text>
+    <text x="1230" y="649" font-size="20" fill="#526b7e">Communication risk analysis</text>
+
+    <g fill="none" stroke="#168eaf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)">
+      <path d="M410 410 H550"/>
+      <path d="M1020 322 H1190"/>
+      <path d="M1020 493 H1100 Q1115 493 1115 508 V572 Q1115 587 1130 587 H1190"/>
+    </g>
+    <text x="485" y="385" text-anchor="middle" font-size="16" fill="#526b7e">REST / JSON</text>
+    <text x="1105" y="296" text-anchor="middle" font-size="16" fill="#526b7e">Persistence</text>
+    <text x="1115" y="467" text-anchor="middle" font-size="16" fill="#526b7e">Analysis requests</text>
+
+    <line x1="70" y1="735" x2="1530" y2="735" stroke="#dce6ed"/>
+    <text x="70" y="777" font-size="17" fill="#526b7e">Application components and primary data flow</text>
+    <text x="1530" y="777" text-anchor="end" font-size="17" fill="#526b7e">High-level portfolio diagram</text>
+  </g>
+</svg>
